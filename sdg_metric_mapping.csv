@@ -1,0 +1,7 @@
+metric,sdg,relevance
+scope1_plus_2 / intensity,SDG 13 – Climate Action,Core
+energy_consumption_mwh,SDG 7 – Affordable & Clean Energy,High
+water_consumption_m3,SDG 6 – Clean Water & Sanitation,High
+female_workforce_pct,SDG 5 – Gender Equality,Medium
+safety_trir,SDG 8 – Decent Work & Economic Growth,Medium
+board_independence_pct,"SDG 16 – Peace, Justice & Strong Institutions",Governance

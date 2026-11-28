@@ -1,0 +1,11 @@
+sector,companies,median_scope1_2_kt,median_intensity,median_damage_musd,median_damage_pct_rev
+Utilities,8,22463.17,183.84,4268.0,3.81
+Energy,3,3863.24,175.24,734.02,3.17
+Materials,6,2700.29,221.36,513.06,5.38
+Industrials,11,922.03,280.72,175.19,5.55
+Consumer Discretionary,13,545.1,422.2,103.57,8.24
+Information Technology,8,322.36,1943.65,61.25,34.31
+Health Care,12,236.69,591.09,44.97,11.42
+Consumer Staples,6,235.79,441.66,44.8,8.46
+Communication Services,5,129.92,1092.49,24.68,23.86
+Financials,8,53.24,665.59,10.12,11.71
